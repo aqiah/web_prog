@@ -1,0 +1,65 @@
+<html>
+    <head><h1>FORMS</h1></head>
+    <br>
+    <br>
+    <form>
+        <!--FULLNAME-->
+        <label for="full_name">Full Name*</label>
+        <!--<input type="text" placeholder="Ënter Your Full Name" value="haiqa" id="full_name"/>-->
+        <!--VALUE jo bhi hm input feild me enter krte wo value me set ho jati
+            we can hardcode it by setting  value="haiqa"  -->
+        <!--PLACEHOLDER : the light text inside the inputfeild-->
+        <!--disabled ==> to disable the option to edit or enter inout-->
+        <input type="text" placeholder="Enter Your Full Name" id="full_name" required/>
+        <br>
+        <br>
+        <!--set range in input feild by min max-->
+        <label>Enter Your Age</label>
+        <input type="number" min="17" max="30" placeholder="Age" name="age" id="age" required/>
+        <br>
+        <br>
+        <!--EMAIL-->
+        <label for="email">Email</label>
+        <input type="email" placeholder="Enter Your Email" id="email" required/>
+        <br>
+        <br>
+        <!--Radio Button-->
+        <label for="gender">Choose Your Gender</label>
+        <div>
+            <input type="radio" value="Male" name="gender"/>
+            <label for="gender">Male</label>
+        </div>
+        <div>
+            <input type="radio" value="Female" name="gender"/>
+            <label for="gender">Female</label>
+        </div>
+        <div>
+            <input type="radio" value="Other" name="gender"/>
+            <label for="gender">Others</label>
+        </div>
+        <br>
+        <div>
+            <label>Select Your Courses</label>
+            <br>
+            <!--<input type="checkbox" value="HTML" checked/>
+            self check or auto check by CHECKED-->
+            <!--when multiple options can be selected take name in terms of array   name="courses[]"-->
+            <!--now in array the selected options will keep on being saved in array instead of beig overwritten-->
+            <input type="checkbox" value="HTML" name="courses[]" checked/>
+            <label>HTML</label>
+            <br>
+            <input type="checkbox" value="JAVA" name="courses[]"/>
+            <label>JAVA</label>
+            <br>
+            <input type="checkbox" value="CSS" name="courses[]"/>
+            <label>CSS</label>
+        </div>
+        
+        <br>
+        <br>
+        <input type="file" placeholder="Your Picure Here" name="pic" id="pic" required/>
+        <BR>
+        <br>
+        <input type="submit" value="Submit"/>
+    </form>
+</html>

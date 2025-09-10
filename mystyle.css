@@ -1,0 +1,51 @@
+header
+{
+    width: 100%;
+    height: 160px;
+    background-color: black;
+}
+
+.logo{
+    width: 19%;
+    height:10% ;
+    background-color: aliceblue;
+    float: left;
+    border-width: 1px;
+    border-style: solid;
+}
+
+.title{
+    width: 24%;
+
+}
+
+section{
+    height: 600px;
+    border-top-width:120px ;
+    border-top-color: palevioletred;
+    border-top-style: solid;
+}
+
+aside{
+    width: 100%;
+    height: 100px ;
+    background-color: blueviolet;
+    opacity: 0.1;           /*lightens the sem color*/
+    float: left;
+}
+
+main{
+    width: 700px;
+    height: 600px;
+    background-color: deeppink;
+    float: left;
+    background-image: url(D:\from_drive_C\study\sem5\webprog\html\pics);
+    background-position : center;
+    background-repeat: repeat-x;
+}
+
+footer{
+    width:100px ;
+    height: 200px;
+    background-color: plum;
+}
