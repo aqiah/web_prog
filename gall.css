@@ -37,6 +37,7 @@ section p {
     text-transform: capitalize;
     font-size: 18px;
     color: #c7b9ff;
+    font-weight: 100;
 }
 
 .gallery {
@@ -67,5 +68,5 @@ section p {
 
 
 *{
-    font-family: 'Times New Roman', Times, serif;
+    font-family: serif, Times, Courier;
 }
